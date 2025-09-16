@@ -1,0 +1,166 @@
+{
+    "patient_id": "SAMPLE_001",
+    "timestamp": "2025-09-17T01:51:56.188343",
+    "basic_info": {
+        "age": 28,
+        "gender": "female",
+        "weight": 65,
+        "height": 162,
+        "bmi": 24.77,
+        "bmi_category": "normal",
+        "activity_level": "moderate",
+        "goals": "weight loss"
+    },
+    "geographic_profile": {
+        "country": "India",
+        "state": "Karnataka",
+        "city": "Bangalore",
+        "climate": "temperate"
+    },
+    "caloric_profile": {
+        "bmr": 1361.5,
+        "tdee": 2110.33,
+        "target_daily_calories": 1793.78,
+        "weekly_calories": 12556.43,
+        "goal_adjustment_factor": 0.85
+    },
+    "dosha_constitution": {
+        "percentages": {
+            "vata": 25.0,
+            "pitta": 15.0,
+            "kapha": 60.0
+        },
+        "dominant_dosha": "kapha",
+        "imbalance_severity": "high"
+    },
+    "macronutrient_targets": {
+        "protein_grams": 170.4,
+        "carbs_grams": 143.5,
+        "fat_grams": 59.8,
+        "protein_percentage": 38.0,
+        "carbs_percentage": 32.0,
+        "fat_percentage": 30.0,
+        "fiber_grams": 26.0
+    },
+    "micronutrient_targets": {
+        "vitamin_d_iu": 1800.0,
+        "vitamin_b12_mcg": 2.4,
+        "iron_mg": 18,
+        "calcium_mg": 1000,
+        "magnesium_mg": 310,
+        "zinc_mg": 9.6,
+        "folate_mcg": 400,
+        "vitamin_c_mg": 75,
+        "omega3_g": 1.1,
+        "selenium_mcg": 71.5,
+        "iodine_mcg": 180.0
+    },
+    "hydration_requirements": {
+        "total_water_liters": 3.63,
+        "base_water_liters": 2.27,
+        "activity_adjustment_ml": 455.0,
+        "metabolic_water_ml": 897.0
+    },
+    "health_risk_assessment": {
+        "metabolic_risk": "medium",
+        "cardiovascular_risk": "low",
+        "digestive_risk": "low",
+        "hormonal_risk": "low",
+        "inflammatory_risk": "low",
+        "risk_factors": [
+            "Hypothyroidism",
+            "Vitamin D deficiency"
+        ]
+    },
+    "dietary_constraints": {
+        "diet_type": "vegetarian",
+        "allergies": [
+            "peanuts"
+        ],
+        "food_intolerances": [
+            "lactose"
+        ],
+        "medical_conditions": [
+            "hypothyroid",
+            "vitamin D deficiency"
+        ],
+        "food_preferences": [],
+        "foods_to_avoid": [],
+        "cuisine_preferences": [
+            "South Indian",
+            "North Indian",
+            "Continental"
+        ],
+        "favorite_foods": [
+            "dal rice",
+            "idli",
+            "salads",
+            "fruits"
+        ],
+        "disliked_foods": [
+            "bitter gourd",
+            "very spicy food"
+        ]
+    },
+    "lifestyle_factors": {
+        "stress_level": "medium",
+        "sleep_quality": "deep sleep but difficulty waking up, sleeps 7-8 hours",
+        "digestion_status": "slow digestion, feels heavy after meals, occasional constipation",
+        "appetite_pattern": "low appetite in mornings, moderate lunch, light dinner",
+        "workout_type": "yoga twice a week",
+        "workout_frequency": 2,
+        "season": "winter",
+        "climate": "temperate"
+    },
+    "analysis_metadata": {
+        "analysis_version": "1.0",
+        "source_file": "patient_data.json",
+        "parameters_used": [
+            "patient_id",
+            "age",
+            "gender",
+            "height",
+            "weight",
+            "activity_level",
+            "goals",
+            "country",
+            "state",
+            "city",
+            "climate",
+            "diet_type",
+            "cuisine_preferences",
+            "favorite_foods",
+            "disliked_foods",
+            "allergies",
+            "food_intolerances",
+            "medical_conditions",
+            "agni",
+            "digestion",
+            "appetite",
+            "bowel_movements",
+            "sleep_quality",
+            "energy_levels",
+            "emotional_tendencies",
+            "stress_levels",
+            "mental_workload",
+            "body_frame",
+            "muscle_tone",
+            "skin_type",
+            "hair_type",
+            "voice_quality",
+            "temperature_preference",
+            "sweat_pattern",
+            "water_intake",
+            "occupation",
+            "workout_type",
+            "workout_intensity",
+            "workout_frequency",
+            "smoking",
+            "alcohol",
+            "caffeine_intake",
+            "season",
+            "consultation_date",
+            "bmi"
+        ]
+    }
+}

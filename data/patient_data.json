@@ -1,0 +1,65 @@
+{
+    "patient_id": "SAMPLE_001",
+    "age": 28,
+    "gender": "female",
+    "height": 162,
+    "weight": 65,
+    "activity_level": "moderate",
+    "goals": "weight loss",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Bangalore",
+    "climate": "temperate",
+    "diet_type": "vegetarian",
+    "cuisine_preferences": [
+        "South Indian",
+        "North Indian",
+        "Continental"
+    ],
+    "favorite_foods": [
+        "dal rice",
+        "idli",
+        "salads",
+        "fruits"
+    ],
+    "disliked_foods": [
+        "bitter gourd",
+        "very spicy food"
+    ],
+    "allergies": [
+        "peanuts"
+    ],
+    "food_intolerances": [
+        "lactose"
+    ],
+    "medical_conditions": [
+        "hypothyroid",
+        "vitamin D deficiency"
+    ],
+    "agni": "manda",
+    "digestion": "slow digestion, feels heavy after meals, occasional constipation",
+    "appetite": "low appetite in mornings, moderate lunch, light dinner",
+    "bowel_movements": "once daily, sometimes constipated",
+    "sleep_quality": "deep sleep but difficulty waking up, sleeps 7-8 hours",
+    "energy_levels": "low energy mornings, tired after lunch",
+    "emotional_tendencies": "calm, sometimes lethargic, slow to anger",
+    "stress_levels": "medium",
+    "mental_workload": "moderate office work, sits most of day",
+    "body_frame": "medium to heavy build",
+    "muscle_tone": "soft",
+    "skin_type": "oily, prone to acne",
+    "hair_type": "thick, oily",
+    "voice_quality": "deep, melodious",
+    "temperature_preference": "prefers warm weather, dislikes cold",
+    "sweat_pattern": "moderate sweating",
+    "water_intake": 2.0,
+    "occupation": "software developer",
+    "workout_type": "yoga twice a week",
+    "workout_intensity": "low",
+    "workout_frequency": 2,
+    "smoking": false,
+    "alcohol": "rarely",
+    "caffeine_intake": "1 cup tea daily",
+    "season": "winter",
+    "consultation_date": "2024-01-15"
+}

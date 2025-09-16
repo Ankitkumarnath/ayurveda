@@ -1,0 +1,601 @@
+{
+  "Day 1": {
+    "Totals": {
+      "Calories": 1959.2399999999998,
+      "Protein_g": 39.379999999999995,
+      "Carbs_g": 201.31,
+      "Fat_g": 120.83000000000001,
+      "Fibre_g": 568.6899999999999
+    },
+    "Breakfast": {
+      "Items": [
+        {
+          "Recipe": "Spiced Apple Crumble  with Greek Yogurt",
+          "Calories": 322.9,
+          "Protein_g": 10.16,
+          "Carbs_g": 61.65,
+          "Fat_g": 4.9,
+          "Fibre_g": 46.53,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Red Rice Dosa ",
+          "Calories": 159.6,
+          "Protein_g": 1.07,
+          "Carbs_g": 4.5,
+          "Fat_g": 15.65,
+          "Fibre_g": 61.72,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 482.5,
+        "Protein_g": 11.23,
+        "Carbs_g": 66.15,
+        "Fat_g": 20.55,
+        "Fibre_g": 108.25
+      }
+    },
+    "Lunch": {
+      "Items": [
+        {
+          "Recipe": "Chawli Ki Phali & Aloo Sabzi ",
+          "Calories": 190.96,
+          "Protein_g": 1.95,
+          "Carbs_g": 9.89,
+          "Fat_g": 16.78,
+          "Fibre_g": 72.3,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Lahori Aloo ",
+          "Calories": 287.34,
+          "Protein_g": 5.73,
+          "Carbs_g": 29.44,
+          "Fat_g": 17.93,
+          "Fibre_g": 65.97,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Amritsari Sookhi Dal ",
+          "Calories": 256.86,
+          "Protein_g": 4.63,
+          "Carbs_g": 24.58,
+          "Fat_g": 17.39,
+          "Fibre_g": 76.86,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 735.16,
+        "Protein_g": 12.31,
+        "Carbs_g": 63.91,
+        "Fat_g": 52.1,
+        "Fibre_g": 215.13
+      }
+    },
+    "Snack": {
+      "Items": [
+        {
+          "Recipe": "Roasted Cauliflower Salad With Quinoa & Garlic Yogurt ",
+          "Calories": 237.04,
+          "Protein_g": 4.14,
+          "Carbs_g": 20.13,
+          "Fat_g": 17.13,
+          "Fibre_g": 80.09,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Homemade Spring Roll Wrapper ",
+          "Calories": 12.0,
+          "Protein_g": 0.32,
+          "Carbs_g": 2.0,
+          "Fat_g": 0.4,
+          "Fibre_g": 2.76,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Kerala Style Tapioca with Coconut Curd Chutney ",
+          "Calories": 20.0,
+          "Protein_g": 0.58,
+          "Carbs_g": 3.45,
+          "Fat_g": 0.64,
+          "Fibre_g": 8.17,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 269.04,
+        "Protein_g": 5.04,
+        "Carbs_g": 25.58,
+        "Fat_g": 18.17,
+        "Fibre_g": 91.02
+      }
+    },
+    "Dinner": {
+      "Items": [
+        {
+          "Recipe": "Kashmiri Style Noon Chai  - Pink Tea",
+          "Calories": 33.0,
+          "Protein_g": 1.23,
+          "Carbs_g": 5.5,
+          "Fat_g": 0.85,
+          "Fibre_g": 47.34,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Cheese and Spinach Tart ",
+          "Calories": 198.94,
+          "Protein_g": 4.09,
+          "Carbs_g": 11.36,
+          "Fat_g": 16.4,
+          "Fibre_g": 10.45,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Hurali Saaru  - Healthy Horse Gram and Coconut Curry",
+          "Calories": 240.6,
+          "Protein_g": 5.48,
+          "Carbs_g": 28.81,
+          "Fat_g": 12.76,
+          "Fibre_g": 96.5,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 472.54,
+        "Protein_g": 10.8,
+        "Carbs_g": 45.67,
+        "Fat_g": 30.01,
+        "Fibre_g": 154.29
+      }
+    }
+  },
+  "Day 2": {
+    "Totals": {
+      "Calories": 1986.48,
+      "Protein_g": 45.459999999999994,
+      "Carbs_g": 178.37,
+      "Fat_g": 129.25,
+      "Fibre_g": 356.34000000000003
+    },
+    "Breakfast": {
+      "Items": [
+        {
+          "Recipe": "Grilled Paneer Pineapple Sandwich ",
+          "Calories": 352.0,
+          "Protein_g": 22.37,
+          "Carbs_g": 15.7,
+          "Fat_g": 22.45,
+          "Fibre_g": 36.32,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Grated Beetroot Chilli Paratha ",
+          "Calories": 116.28,
+          "Protein_g": 0.83,
+          "Carbs_g": 4.54,
+          "Fat_g": 10.97,
+          "Fibre_g": 12.39,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 468.28,
+        "Protein_g": 23.2,
+        "Carbs_g": 20.24,
+        "Fat_g": 33.42,
+        "Fibre_g": 48.71
+      }
+    },
+    "Lunch": {
+      "Items": [
+        {
+          "Recipe": "Khaja  (Layered Fritters Dunked In Sugar Syrup)",
+          "Calories": 285.3,
+          "Protein_g": 0.64,
+          "Carbs_g": 14.0,
+          "Fat_g": 25.8,
+          "Fibre_g": 10.9,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Methi Pakoras ",
+          "Calories": 371.06,
+          "Protein_g": 5.41,
+          "Carbs_g": 49.7,
+          "Fat_g": 17.08,
+          "Fibre_g": 52.68,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 656.36,
+        "Protein_g": 6.05,
+        "Carbs_g": 63.7,
+        "Fat_g": 42.88,
+        "Fibre_g": 63.58
+      }
+    },
+    "Snack": {
+      "Items": [
+        {
+          "Recipe": "Garlic Methi Raita ",
+          "Calories": 171.82,
+          "Protein_g": 1.27,
+          "Carbs_g": 7.08,
+          "Fat_g": 16.17,
+          "Fibre_g": 29.69,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Garlic Mint Chutney ",
+          "Calories": 84.14,
+          "Protein_g": 1.53,
+          "Carbs_g": 20.86,
+          "Fat_g": 0.7,
+          "Fibre_g": 20.51,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Homemade Spring Roll Wrapper ",
+          "Calories": 12.0,
+          "Protein_g": 0.32,
+          "Carbs_g": 2.0,
+          "Fat_g": 0.4,
+          "Fibre_g": 2.76,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 267.96,
+        "Protein_g": 3.12,
+        "Carbs_g": 29.94,
+        "Fat_g": 17.27,
+        "Fibre_g": 52.96
+      }
+    },
+    "Dinner": {
+      "Items": [
+        {
+          "Recipe": "Andhra Style Lettuce Pulp  (Spinach Dal )",
+          "Calories": 260.68,
+          "Protein_g": 6.34,
+          "Carbs_g": 23.75,
+          "Fat_g": 17.23,
+          "Fibre_g": 113.2,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Ambul Polos Curry - Sri Lankan Jack Fruit Curry  With Pol Sambol",
+          "Calories": 333.2,
+          "Protein_g": 6.75,
+          "Carbs_g": 40.74,
+          "Fat_g": 18.45,
+          "Fibre_g": 77.89,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 593.88,
+        "Protein_g": 13.09,
+        "Carbs_g": 64.49,
+        "Fat_g": 35.68,
+        "Fibre_g": 191.09
+      }
+    }
+  },
+  "Day 3": {
+    "Totals": {
+      "Calories": 1954.5800000000002,
+      "Protein_g": 45.37,
+      "Carbs_g": 286.70000000000005,
+      "Fat_g": 77.96000000000001,
+      "Fibre_g": 361.13
+    },
+    "Breakfast": {
+      "Items": [
+        {
+          "Recipe": "Spiced Apple Crumble  with Greek Yogurt",
+          "Calories": 322.9,
+          "Protein_g": 10.16,
+          "Carbs_g": 61.65,
+          "Fat_g": 4.9,
+          "Fibre_g": 46.53,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Goan Style Dhayanche Fov  (Curd Poha )",
+          "Calories": 56.7,
+          "Protein_g": 0.48,
+          "Carbs_g": 13.0,
+          "Fat_g": 0.6,
+          "Fibre_g": 4.8,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 379.6,
+        "Protein_g": 10.64,
+        "Carbs_g": 74.65,
+        "Fat_g": 5.5,
+        "Fibre_g": 51.33
+      }
+    },
+    "Lunch": {
+      "Items": [
+        {
+          "Recipe": "Yellow Pumpkin Pulao ",
+          "Calories": 421.88,
+          "Protein_g": 6.05,
+          "Carbs_g": 61.43,
+          "Fat_g": 17.18,
+          "Fibre_g": 55.25,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Malaysian Nasi Lemak Rice ",
+          "Calories": 209.0,
+          "Protein_g": 4.39,
+          "Carbs_g": 45.08,
+          "Fat_g": 0.73,
+          "Fibre_g": 0.0,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Moong Dal Sookhi Sabzi ",
+          "Calories": 185.76,
+          "Protein_g": 2.17,
+          "Carbs_g": 11.36,
+          "Fat_g": 16.22,
+          "Fibre_g": 49.66,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 816.64,
+        "Protein_g": 12.61,
+        "Carbs_g": 117.87,
+        "Fat_g": 34.13,
+        "Fibre_g": 104.91
+      }
+    },
+    "Snack": {
+      "Items": [
+        {
+          "Recipe": "Strawberry and Avocado Caprese Salad ",
+          "Calories": 213.6,
+          "Protein_g": 3.63,
+          "Carbs_g": 14.4,
+          "Fat_g": 16.55,
+          "Fibre_g": 62.41,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Baked Mathri  (Non Fried Tea Time Snack)",
+          "Calories": 34.5,
+          "Protein_g": 1.43,
+          "Carbs_g": 5.38,
+          "Fat_g": 1.1,
+          "Fibre_g": 37.59,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Homemade Spring Roll Wrapper ",
+          "Calories": 12.0,
+          "Protein_g": 0.32,
+          "Carbs_g": 2.0,
+          "Fat_g": 0.4,
+          "Fibre_g": 2.76,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 260.1,
+        "Protein_g": 5.38,
+        "Carbs_g": 21.78,
+        "Fat_g": 18.05,
+        "Fibre_g": 102.76
+      }
+    },
+    "Dinner": {
+      "Items": [
+        {
+          "Recipe": "Potato And Peas Curry  In Coconut Milk Gravy",
+          "Calories": 214.02,
+          "Protein_g": 9.83,
+          "Carbs_g": 41.26,
+          "Fat_g": 2.46,
+          "Fibre_g": 61.42,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Palak Paneer Bhurji  - Palak Paneer Bhurji ",
+          "Calories": 257.72,
+          "Protein_g": 6.04,
+          "Carbs_g": 24.49,
+          "Fat_g": 17.27,
+          "Fibre_g": 40.71,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Watermelon Carrot Radish Juice ",
+          "Calories": 26.5,
+          "Protein_g": 0.87,
+          "Carbs_g": 6.65,
+          "Fat_g": 0.55,
+          "Fibre_g": 0.0,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 498.24,
+        "Protein_g": 16.74,
+        "Carbs_g": 72.4,
+        "Fat_g": 20.28,
+        "Fibre_g": 102.13
+      }
+    }
+  },
+  "Day 4": {
+    "Totals": {
+      "Calories": 2120.7,
+      "Protein_g": 43.78,
+      "Carbs_g": 247.40000000000003,
+      "Fat_g": 118.53,
+      "Fibre_g": 569.5799999999999
+    },
+    "Breakfast": {
+      "Items": [
+        {
+          "Recipe": "Jaggery Sweetened Apple Oatmeal ",
+          "Calories": 256.5,
+          "Protein_g": 10.07,
+          "Carbs_g": 43.93,
+          "Fat_g": 5.33,
+          "Fibre_g": 68.84,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Khaman Dhokla Poha ",
+          "Calories": 205.06,
+          "Protein_g": 2.39,
+          "Carbs_g": 13.68,
+          "Fat_g": 16.51,
+          "Fibre_g": 16.07,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 461.56,
+        "Protein_g": 12.46,
+        "Carbs_g": 57.61,
+        "Fat_g": 21.84,
+        "Fibre_g": 84.91
+      }
+    },
+    "Lunch": {
+      "Items": [
+        {
+          "Recipe": "Sarson Saag Pulao -Spinach Mustard Greens Pulao",
+          "Calories": 433.24,
+          "Protein_g": 10.49,
+          "Carbs_g": 72.72,
+          "Fat_g": 13.11,
+          "Fibre_g": 54.26,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Methi Thalipeeth  (Fresh Fenugreek Leaves Flat Bread)",
+          "Calories": 184.6,
+          "Protein_g": 1.4,
+          "Carbs_g": 9.23,
+          "Fat_g": 16.52,
+          "Fibre_g": 56.08,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Dal Tadka  Flavored with Lemon and Coriander",
+          "Calories": 158.38,
+          "Protein_g": 2.62,
+          "Carbs_g": 13.93,
+          "Fat_g": 11.61,
+          "Fibre_g": 39.5,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 776.22,
+        "Protein_g": 14.51,
+        "Carbs_g": 95.88,
+        "Fat_g": 41.24,
+        "Fibre_g": 149.84
+      }
+    },
+    "Snack": {
+      "Items": [
+        {
+          "Recipe": "Stuffed Karela With Aloo ",
+          "Calories": 169.96,
+          "Protein_g": 1.04,
+          "Carbs_g": 6.39,
+          "Fat_g": 16.33,
+          "Fibre_g": 42.22,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Achari Masala  For Fresh Pickles - Sambharo Masala",
+          "Calories": 35.52,
+          "Protein_g": 1.22,
+          "Carbs_g": 4.95,
+          "Fat_g": 1.66,
+          "Fibre_g": 89.7,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Onion Raita  - Onion Raita ",
+          "Calories": 62.3,
+          "Protein_g": 1.89,
+          "Carbs_g": 13.12,
+          "Fat_g": 0.79,
+          "Fibre_g": 10.75,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 267.78,
+        "Protein_g": 4.15,
+        "Carbs_g": 24.46,
+        "Fat_g": 18.78,
+        "Fibre_g": 142.67
+      }
+    },
+    "Dinner": {
+      "Items": [
+        {
+          "Recipe": "Uchellu Chutney ",
+          "Calories": 225.2,
+          "Protein_g": 2.28,
+          "Carbs_g": 18.7,
+          "Fat_g": 16.58,
+          "Fibre_g": 59.29,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Khus And Cucumber Mojito ",
+          "Calories": 101.7,
+          "Protein_g": 2.28,
+          "Carbs_g": 25.9,
+          "Fat_g": 1.0,
+          "Fibre_g": 8.73,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Pumpkin Erissery  - Kerala Pumpkin Coconut Curry",
+          "Calories": 230.84,
+          "Protein_g": 4.39,
+          "Carbs_g": 15.47,
+          "Fat_g": 17.72,
+          "Fibre_g": 113.6,
+          "Amount_g": 100
+        },
+        {
+          "Recipe": "Hash Brown With Spinach & Cheese ",
+          "Calories": 57.4,
+          "Protein_g": 3.71,
+          "Carbs_g": 9.38,
+          "Fat_g": 1.37,
+          "Fibre_g": 10.54,
+          "Amount_g": 100
+        }
+      ],
+      "MealTotals": {
+        "Calories": 615.14,
+        "Protein_g": 12.66,
+        "Carbs_g": 69.45,
+        "Fat_g": 36.67,
+        "Fibre_g": 192.16
+      }
+    }
+  }
+}
